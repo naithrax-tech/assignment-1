@@ -1,2 +1,5 @@
-# assignment-1
-assignment#1website
+- Hi my name is naithrax-tech
+- In interested in coding
+- Im currently learning about the css in coding and in web design
+- I am collaborating on the vs code I am working so far
+- how to email me
